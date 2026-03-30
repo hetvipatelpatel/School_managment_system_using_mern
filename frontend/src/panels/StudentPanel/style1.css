@@ -1,0 +1,318 @@
+.student-container {
+  padding: 40px 20px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.student-heading {
+  font-size: 3rem;
+  color: #1a202c;
+  margin-bottom: 10px;
+}
+
+.student-subtitle {
+  font-size: 1.2rem;
+  color: #4a5568;
+  margin-bottom: 40px;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 0 10px;
+}
+
+.student-card {
+  background-color: #ffffff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.student-icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.student-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+/* Timetable.css */
+.timetable-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.loading, .no-timetable {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  color: #555;
+}
+
+.timetable-header {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+  display: inline-block;
+  width: 100%;
+}
+
+.timetable-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.day-column {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+.day-header {
+  text-align: center;
+  color: #3498db;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.periods-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.period-card {
+  background-color: white;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.period-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.period-number {
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.subject {
+  font-size: 1.1rem;
+  color: #3498db;
+  margin-bottom: 3px;
+}
+
+.teacher {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .timetable-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .timetable-header {
+    font-size: 1.5rem;
+  }
+}
+
+.materials-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: 30px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.materials-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.no-materials {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+.material-card {
+  background: #f9f9f9;
+  border-left: 5px solid #3498db;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.material-card:hover {
+  transform: translateY(-3px);
+  background: #eef6fc;
+}
+
+.material-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #34495e;
+}
+
+.material-card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 14px;
+  background: #3498db;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #217dbb;
+}
+.homework-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: 30px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.homework-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.no-homework {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+.homework-card {
+  background: #f9f9f9;
+  border-left: 5px solid #2ecc71;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.homework-card:hover {
+  transform: translateY(-3px);
+  background: #f3fcf7;
+}
+
+.homework-card h4 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #34495e;
+}
+
+.homework-card p {
+  margin: 0 0 6px 0;
+  color: #555;
+}
+
+.homework-date {
+  display: block;
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+.results-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 800px;
+  margin: 30px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.results-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.no-results {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.results-table th, .results-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.results-table th {
+  background: #2c3e50;
+  color: #fff;
+}
+
+.results-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.pass-row {
+  background-color: #f3fcf7;
+}
+
+.fail-row {
+  background-color: #fff5f5;
+}
+
+.pass {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.fail {
+  color: #e74c3c;
+  font-weight: bold;
+}

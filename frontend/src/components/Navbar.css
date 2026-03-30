@@ -1,0 +1,60 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background-color: #004080; /* deep blue */
+  color: white;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  height: 90px;
+  margin-right: 15px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffd700; /* golden hover */
+}
+
+.nav-right .btn {
+  text-decoration: none;
+  padding: 8px 15px;
+  margin-left: 10px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.btn-login {
+  background: white;
+  color: #004080;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background: #ffd700;
+  color: #004080;
+}
+
+.btn-register {
+  background: #ffd700;
+  color: #004080;
+  font-weight: bold;
+}
+
+.btn-register:hover {
+  background: white;
+  color: #004080;
+}
